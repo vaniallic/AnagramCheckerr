@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    background: #ffdfdf;
+  }
+  
+  .kotak {
+    width: 90%;
+    max-width: 380px;
+    padding: 28px;
+    background: rgb(255, 199, 190);
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+  }
+  
+  input {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    border: 1px solid #883a4b;
+    border-radius: 6px;
+    font-size: 16px;
+  }
+  
+  button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #772a4d;
+    color: rgb(239, 205, 215);
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  button:hover {
+    background: #5f1a39;
+  }
+  
+  #hasil {
+    margin-top: 16px;
+    font-weight: bold;
+  }
+  
+  .benar {
+    color: #053e0f;
+  }
+  
+  .salah {
+    color: #931111;
+  }
