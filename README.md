@@ -2,6 +2,8 @@
 
 A simple web page that checks whether two words are anagrams of each other.
 
+**Live demo:** https://anagram-checker-rust.vercel.app/
+
 ## How to use
 
 1. Open `index.html` in your browser.
